@@ -1,0 +1,6 @@
+{
+  "name": "Noor Alert — Smart Ramadan Voice & Adhan",
+  "description": "Automated Sehri and Iftar voice announcement system with multilingual TTS, custom Adhan audio queue, server-side scheduling, Web Push notifications, and PWA support.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

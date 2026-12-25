@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Noor Alert">
+  <rect width="512" height="512" rx="108" fill="#0F3D2A"/>
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none" stroke="#C59B4E" stroke-opacity="0.35" stroke-width="6"/>
+  <path d="M294 128a124 124 0 1 0 92 204 102 102 0 1 1-92-204z" fill="#E8C97E"/>
+  <circle cx="332" cy="186" r="14" fill="#F8F6F1"/>
+  <path d="M168 386h176" stroke="#C59B4E" stroke-opacity="0.6" stroke-width="10" stroke-linecap="round"/>
+</svg>
